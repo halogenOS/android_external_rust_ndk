@@ -1,0 +1,6 @@
+shared_libs: [
+    "libandroid",
+    "libjnigraphics",
+    "libmediandk",
+    "libnativewindow",
+]

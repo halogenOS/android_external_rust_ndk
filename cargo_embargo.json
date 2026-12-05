@@ -1,0 +1,40 @@
+{
+  "features": [
+    "api-level-23",
+    "api-level-24",
+    "api-level-25",
+    "api-level-26",
+    "api-level-27",
+    "api-level-28",
+    "api-level-29",
+    "api-level-30",
+    "api-level-31",
+    "bitmap",
+    "media",
+    "nativewindow"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "product_available": false,
+  "vendor_available": false,
+  "module_name_overrides": {
+    "external_rust_crates_ndk-sys_license": "external_rust_crates_ndk-sys-0.6_license",
+    "libndk_sys": "libndk_sys_0_6",
+    "libthiserror": "libthiserror_1"
+  },
+  "package": {
+    "ndk": {
+      "license_text": [
+        ":external_rust_ndk_license_text"
+      ],
+      "host_supported": false
+    },
+    "ndk-sys": {
+      "license_text": [
+        ":external_rust_ndk_license_text"
+      ],
+      "host_supported": false,
+      "add_module_block": "ndk_sys_module_block.bp.fragment"
+    }
+  }
+}
